@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito - NovaStream</title>
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+
+  <header>
+    <h1>NovaStream</h1>
+    <a href="index.html">⬅ Seguir comprando</a>
+  </header>
+
+  <main class="carrito-container">
+    <h2>🛒 Tu Carrito</h2>
+    <div id="carrito-lista" class="carrito-productos"></div> <!-- 🔥 Aquí se renderizan los productos -->
+
+    <div class="carrito-resumen">
+      <p>Subtotal: <span id="subtotal">$0</span></p>
+      <p>IVA (16%): <span id="iva">$0</span></p>
+      <p><strong>Total: <span id="total" class="texto-tornasol">$0</span></strong></p>
+
+      <label for="metodo-pago">Método de pago:</label>
+      <select id="metodo-pago">
+        <option value="tarjeta">Tarjeta Crédito/Débito</option>
+        <option value="paypal">PayPal</option>
+        <option value="google">Google Pay</option>
+        <option value="apple">Apple Pay</option>
+        <option value="oxxo">OXXO</option>
+        <option value="mercado">Mercado Pago</option>
+        <option value="bancomer">Transferencia Bancomer</option>
+        <option value="banamex">Transferencia Banamex</option>
+        <option value="santander">Transferencia Santander</option>
+      </select>
+
+      <!-- ✅ Solo un botón -->
+      <button id="finalizar" class="btn-finalizar">Finalizar Compra</button>
+    </div>
+  </main>
+
+  <!-- 🔥 MODAL LOGIN -->
+  <div id="auth-modal" class="modal oculto">
+    <div class="modal-content">
+      <h2 id="auth-title">Inicia Sesión</h2>
+      <input id="auth-email" type="email" placeholder="Correo">
+      <input id="auth-pass" type="password" placeholder="Contraseña">
+      <button id="auth-btn">Entrar</button>
+      <p id="auth-msg"></p>
+      <p>¿No tienes cuenta? <a href="#" id="toggle-register">Regístrate aquí</a></p>
+      <button onclick="cerrarModal('auth-modal')">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="./js/carrito.js"></script>
+  <script src="./js/auth.js"></script>
+</body>
+</html>

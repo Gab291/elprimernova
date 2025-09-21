@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap');
+
+:root{
+  --clr-main:#3352a8;
+  --clr-main-light:#785ce9;
+  --clr-white:#ececec;
+  --clr-gray:#e2e2e2;
+  --clr-red:#961818;
+}
+
+/* Reset y tipografía */
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Rubik',sans-serif}
+body{background:#fafafa;color:#222}
+
+/* Layout */
+.wrapper{display:grid;grid-template-columns:1fr 4fr;background:var(--clr-main)}
+aside{padding:2rem;padding-right:0;color:var(--clr-white);position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:space-between}
+.logo{font-weight:400;font-size:1.3rem}
+.menu{display:flex;flex-direction:column;gap:.5rem}
+.boton-menu{background:transparent;border:0;color:var(--clr-white);cursor:pointer;display:flex;align-items:center;gap:1rem;font-weight:600;padding:1rem;font-size:.9rem;width:100%}
+.boton-menu.active{background:var(--clr-white);color:var(--clr-main);border-top-left-radius:1rem;border-bottom-left-radius:1rem;position:relative}
+.boton-carrito{margin-top:2rem}
+.numerito{background:var(--clr-white);color:var(--clr-main);padding:.15rem .25rem;border-radius:.25rem}
+.menu-seccion{margin:1rem 0 0.5rem 1rem;font-size:.85rem;font-weight:bold;color:#ddd;text-transform:uppercase;letter-spacing:1px}
+.boton-menu.opcion{background:#f4f4f4;color:#333;border-radius:10px;margin:0.4rem 1rem;text-align:left;padding:.6rem 1rem;display:flex;align-items:center;gap:.5rem;transition:all .3s}
+.boton-menu.opcion:hover{background:linear-gradient(135deg,#6a11cb,#2575fc,#ff6ec4);background-size:200% 200%;animation:tornasol 3s ease infinite;color:#fff}
+
+/* Main */
+main{background:var(--clr-white);margin:1rem;margin-left:0;border-radius:2rem;padding:3rem}
+.titulo-principal{color:var(--clr-main);margin-bottom:2rem}
+.contenedor-productos{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+
+/* Producto card */
+.producto{background:#fff;border-radius:16px;padding:1rem;box-shadow:0 6px 18px rgba(0,0,0,.06);transition:transform .15s}
+.producto:hover{transform:translateY(-6px)}
+.producto-imagen{width:100%;border-radius:12px;object-fit:cover;height:140px}
+.producto-detalles{background:var(--clr-main);color:#fff;padding:.6rem;border-radius:12px;margin-top:-2rem;position:relative;display:flex;flex-direction:column;gap:.25rem}
+.producto-titulo{font-size:1rem}
+.producto-precio{color:#ffdd57;font-weight:700}
+.producto-agregar{border:0;background:var(--clr-white);color:var(--clr-main);padding:.5rem;border-radius:20px;cursor:pointer;font-weight:700}
+
+/* Header mobile */
+.header-mobile{display:none}
+.open-menu,.close-menu{background:transparent;border:0;color:#fff;font-size:1.5rem}
+
+/* Carrito (pastel tornasol) */
+.carrito-container{max-width:900px;margin:2rem auto;padding:2rem;background:#fff;border-radius:20px;box-shadow:0 6px 24px rgba(0,0,0,0.08)}
+.carrito-productos{display:flex;flex-direction:column;gap:1rem;margin-bottom:1rem}
+.carrito-item{display:flex;align-items:center;justify-content:space-between;background:#fff;border-radius:14px;padding:1rem;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.carrito-item img{width:80px;height:60px;border-radius:10px;object-fit:cover;margin-right:1rem}
+.carrito-item-info{flex:1;display:flex;flex-direction:column}
+.carrito-item-info h4{margin:0;font-size:1rem;font-weight:700;color:#333}
+.carrito-item-info p{margin:.2rem 0;color:#666}
+.carrito-item button{background:#ff4d6d;border:0;color:#fff;padding:.45rem .8rem;border-radius:8px;cursor:pointer}
+.carrito-item button:hover{background:#e63950}
+
+/* Resumen */
+.carrito-resumen{margin-top:1rem;display:flex;flex-direction:column;gap:.6rem}
+#metodo-pago,#metodo-pago:focus{padding:.6rem;border-radius:10px;border:2px solid #ddd;background:#fafafa}
+.btn-finalizar{margin-top:.6rem;padding:1rem;border-radius:14px;border:0;font-weight:700;cursor:pointer;background:linear-gradient(90deg,#ffb6c1,#add8e6,#fff0b3,#d8b4f8);background-size:400% 400%;animation:tornasolPastel 10s linear infinite;color:#444}
+
+/* Texto tornasol para total */
+.texto-tornasol{font-weight:700;margin:1rem 0;font-size:1.2rem;background:linear-gradient(90deg,#ffb6c1,#add8e6,#fff0b3,#d8b4f8);background-size:400% 400%;background-clip:text;color:transparent;animation:tornasolPastel 8s linear infinite}
+
+/* Modal */
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.5);z-index:1000}
+.modal.oculto{display:none !important}
+.modal-content{background:#fff;padding:2rem;border-radius:12px;width:92%;max-width:420px;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.close-btn{position:absolute;top:10px;right:14px;font-size:1.4rem;color:#888;cursor:pointer}
+.form-group input{width:100%;padding:.8rem;margin:.6rem 0;border-radius:10px;border:1px solid #ddd;outline:none}
+.btn-auth{width:100%;padding:.9rem;border-radius:12px;border:0;font-weight:700;color:#fff;background:linear-gradient(90deg,#6a11cb,#2575fc,#ff6ec4);background-size:200% 200%;animation:tornasol 5s ease infinite}
+
+/* Perfil */
+.perfil-header{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;background:linear-gradient(90deg,#6a11cb,#2575fc,#ff6ec4);color:#fff}
+.btn-volver{background:#fff;color:#2575fc;padding:.6rem 1rem;border-radius:10px;text-decoration:none;font-weight:700}
+.perfil-container{display:flex;justify-content:center;margin:3rem auto;padding:1rem}
+.perfil-card{background:#fff;padding:2rem;border-radius:1rem;box-shadow:0 4px 15px rgba(0,0,0,.15);max-width:540px;text-align:center}
+.perfil-info{margin:1.5rem 0;text-align:left}
+input[type="password"]{width:100%;padding:.7rem;margin:.6rem 0;border:1px solid #ccc;border-radius:10px}
+
+/* botones perfil */
+.btn-accion,.btn-delete,.btn-logout{width:100%;padding:.8rem;margin-top:.5rem;border-radius:12px;border:0;font-weight:700;cursor:pointer}
+.btn-accion{background:#2575fc;color:#fff}
+.btn-delete{background:#e60023;color:#fff}
+.btn-logout{background:linear-gradient(90deg,#ff6ec4,#2575fc,#6a11cb);background-size:200% 200%;animation:tornasol 5s ease infinite;color:#fff}
+
+/* Animaciones tornasol */
+@keyframes tornasolPastel{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes tornasol{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+/* Responsive */
+@media (max-width:900px){.contenedor-productos{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:675px){.contenedor-productos{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){
+  .wrapper{display:flex;flex-direction:column}
+  aside{position:fixed;z-index:9;background:var(--clr-main);left:0;transform:translateX(-100%);opacity:0;visibility:hidden;transition:.2s}
+  .aside-visible{transform:translateX(0);opacity:1;visibility:visible}
+  .header-mobile{display:flex;justify-content:space-between;align-items:center;padding:1rem}
+  main{margin:1rem;padding:2rem}
+  .contenedor-productos{grid-template-columns:1fr 1fr}
+}
+@media (max-width:400px){.contenedor-productos{grid-template-columns:1fr}}

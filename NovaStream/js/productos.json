@@ -1,0 +1,86 @@
+[
+  {
+    "id": "p1",
+    "titulo": "Netflix - 1 mes",
+    "precio": 140,
+    "imagen": "./img/streaming/netflixuno.jpg",
+    "categoria": { "id": "peliculas", "nombre": "Películas y Series" }
+  },
+  {
+    "id": "p2",
+    "titulo": "Disney+ - 1 mes",
+    "precio": 120,
+    "imagen": "./img/streaming/disney+1.jpg",
+    "categoria": { "id": "peliculas", "nombre": "Películas y Series" }
+  },
+  {
+    "id": "p3",
+    "titulo": "HBO Max - 1 mes",
+    "precio": 130,
+    "imagen": "./img/streaming/hbo.jpg",
+    "categoria": { "id": "peliculas", "nombre": "Películas y Series" }
+  },
+  {
+    "id": "p4",
+    "titulo": "Amazon Prime Video - 1 mes",
+    "precio": 99,
+    "imagen": "./img/streaming/amazon1.jpg",
+    "categoria": { "id": "peliculas", "nombre": "Películas y Series" }
+  },
+  {
+    "id": "p5",
+    "titulo": "Spotify Premium - 1 mes",
+    "precio": 90,
+    "imagen": "./img/musica/spotify.jpg",
+    "categoria": { "id": "musica", "nombre": "Música" }
+  },
+  {
+    "id": "p6",
+    "titulo": "Apple Music - 1 mes",
+    "precio": 85,
+    "imagen": "./img/musica/apple.jpg",
+    "categoria": { "id": "musica", "nombre": "Música" }
+  },
+  {
+    "id": "p7",
+    "titulo": "YouTube Music - 1 mes",
+    "precio": 79,
+    "imagen": "",
+    "categoria": { "id": "musica", "nombre": "Música" }
+  },
+  {
+    "id": "p8",
+    "titulo": "Crunchyroll - 1 mes",
+    "precio": 80,
+    "imagen": "./img/anime/crunchyroll1.jpg",
+    "categoria": { "id": "anime", "nombre": "Anime" }
+  },
+  {
+    "id": "p9",
+    "titulo": "Funimation - 1 mes",
+    "precio": 75,
+    "imagen": "",
+    "categoria": { "id": "anime", "nombre": "Anime" }
+  },
+  {
+    "id": "p10",
+    "titulo": "DAZN - 1 mes",
+    "precio": 150,
+    "imagen": "",
+    "categoria": { "id": "deportes", "nombre": "Deportes en Vivo" }
+  },
+  {
+    "id": "p11",
+    "titulo": "ESPN+ - 1 mes",
+    "precio": 130,
+    "imagen": "",
+    "categoria": { "id": "deportes", "nombre": "Deportes en Vivo" }
+  },
+  {
+    "id": "p12",
+    "titulo": "Disney+ + Star+ + ESPN (Combo 3 en 1)",
+    "precio": 280,
+    "imagen": "",
+    "categoria": { "id": "combos", "nombre": "Combos / Paquetes" }
+  }
+]

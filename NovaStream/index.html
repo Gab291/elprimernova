@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NovaStream — Streaming</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+
+  <div class="wrapper">
+    <header class="header-mobile">
+      <h1 class="logo">NovaStream</h1>
+      <button class="open-menu" id="open-menu"><i class="bi bi-list"></i></button>
+    </header>
+
+    <aside>
+      <button class="close-menu" id="close-menu"><i class="bi bi-x"></i></button>
+      <header><h1 class="logo">NovaStream</h1></header>
+
+      <nav>
+       <ul class="menu">
+  <li><button id="todos" class="boton-menu boton-categoria active"><i class="bi bi-star-fill"></i> Todos los servicios</button></li>
+
+  <li><button id="peliculas" class="boton-menu boton-categoria"><i class="bi bi-film"></i> Películas y Series</button></li>
+
+  <li><button id="musica" class="boton-menu boton-categoria"><i class="bi bi-music-note-beamed"></i> Música</button></li>
+
+  <li><button id="deportes" class="boton-menu boton-categoria"><i class="bi bi-trophy"></i> Deportes en Vivo</button></li>
+
+  <li><button id="anime" class="boton-menu boton-categoria"><i class="bi bi-play-btn"></i> Anime</button></li>
+
+  <li><button id="combos" class="boton-menu boton-categoria"><i class="bi bi-gift"></i> Combos / Paquetes</button></li>
+
+  <li><a class="boton-menu boton-carrito" href="./carrito.html"><i class="bi bi-cart"></i> Carrito <span id="numerito" class="numerito">0</span></a></li>
+</ul>
+          <hr>
+          <p class="menu-seccion">Opciones</p>
+          <li><button id="perfil" class="boton-menu opcion"><i class="bi bi-person-circle"></i>Mi Perfil</button></li>
+          <li><button id="historial" class="boton-menu opcion" id="ver-historial"><i class="bi bi-clock-history"></i> Historial</button></li>
+          <li><button id="soporte" class="boton-menu opcion"><i class="bi bi-headset"></i> Soporte</button></li>
+        </ul>
+      </nav>
+
+      <footer><p class="texto-footer">© 2025 NovaStream</p></footer>
+    </aside>
+
+    <main>
+      <h2 class="titulo-principal" id="titulo-principal">Servicios de streaming</h2>
+      <div id="contenedor-productos" class="contenedor-productos"></div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/menu.js"></script>
+</body>
+</html>

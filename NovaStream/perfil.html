@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi Perfil - NovaStream</title>
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+  <header class="perfil-header">
+    <h1>👤 Mi Perfil</h1>
+    <a href="index.html" class="btn-volver">⬅ Volver a la tienda</a>
+  </header>
+
+  <main class="perfil-container">
+    <div class="perfil-card">
+      <h2>Bienvenido, <span id="perfil-email"></span></h2>
+      <div class="perfil-info">
+        <p><strong>Email:</strong> <span id="perfil-email-data"></span></p>
+        <p><strong>Última sesión:</strong> <span id="perfil-ultimo"></span></p>
+        <p><strong>Cuenta creada:</strong> <span id="perfil-creado"></span></p>
+      </div>
+
+      <hr>
+      <h3>Cambiar contraseña</h3>
+      <input type="password" id="new-pass" placeholder="Nueva contraseña">
+      <button id="update-pass" class="btn-accion">Actualizar Contraseña</button>
+
+      <hr>
+      <h3>Eliminar cuenta</h3>
+      <button id="delete-account" class="btn-delete">❌ Eliminar mi cuenta</button>
+
+      <hr>
+      <button id="logout" class="btn-logout">Cerrar sesión</button>
+    </div>
+  </main>
+
+  <script src="./js/perfil.js"></script>
+</body>
+</html>
